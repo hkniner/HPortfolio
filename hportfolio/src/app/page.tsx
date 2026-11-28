@@ -5,9 +5,9 @@ import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 
 const SKILLS = {
-  Frontend: ["TypeScript", "React", "Next.js", "CSS"],
-  Backend: ["Node.js", "SQL", "MySQL", "REST APIs"],
-  "Data & AI": ["Python", "Pandas", "LLM APIs", "ETL"],
+  "Frontend": ["TypeScript", "React", "Next.js", "CSS"],
+  "Backend": ["Node.js", "SQL", "MySQL", "Java", "C"],
+  "Data & AI": ["Python", "Pandas", "LLM APIs", "ETL Processes"],
 };
 
 export default function Home() {
@@ -16,7 +16,7 @@ export default function Home() {
       <ParticleField />
       <main className="wrap">
         <Glass as="nav">
-          <span className="logo">YN</span>
+          <span className="logo">HK</span>
           <ul>
             <li><a href="#work">Work</a></li>
             <li><a href="#skills">Skills</a></li>
@@ -32,7 +32,7 @@ export default function Home() {
         </section>
 
         <section id="skills">
-          <h2>What I work with</h2>
+          <h2>My Technologies</h2>
           <div className="skills">
             {Object.entries(SKILLS).map(([group, items]) => (
               <Glass key={group}>
@@ -44,7 +44,7 @@ export default function Home() {
         </section>
 
         <section id="contact"><Contact /></section>
-        <footer>© {new Date().getFullYear()} Your Name</footer>
+        <footer>© {new Date().getFullYear()} Henry Koch</footer>
       </main>
     </>
   );
