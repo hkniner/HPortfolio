@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import Glass from "./Glass";
 
-const ROLES = ["full-stack apps", "AI-powered tools", "data pipelines", "clean interfaces"];
+const ROLES = ["full-stack apps", "AI-powered tools", "complex databases"];
 
 export default function Hero() {
   const [i, setI] = useState(0);
@@ -16,12 +16,12 @@ export default function Hero() {
     <header className="hero">
       <div>
         <h1>
-          Hi, I&apos;m Your Name.<br />
+          Hi, I&apos;m Henry Koch.<br />
           I build <span key={i} className="role grad">{ROLES[i]}</span>
         </h1>
         <p className="lead">
-          Software engineer who turns messy problems into fast, well-designed products.
-          Replace this paragraph with one or two sentences about you.
+          Software Engineer that loves building products for people to use and serve purposes. 
+          Being organized and solving problems are my forte, making this site a one-stop shop for everything that I do.
         </p>
         <div className="cta">
           <a className="btn primary" href="#work">See my work</a>
@@ -31,9 +31,8 @@ export default function Hero() {
       <Glass className="status">
         <h3><span className="live" />Available for new projects</h3>
         <dl>
-          <div><dt>Based in</dt><dd>City, Country</dd></div>
+          <div><dt>Based in</dt><dd>Orono, Maine</dd></div>
           <div><dt>Currently building</dt><dd>An AI reflection app</dd></div>
-          <div><dt>Main stack</dt><dd>TypeScript, React, Next.js, SQL</dd></div>
         </dl>
       </Glass>
     </header>
