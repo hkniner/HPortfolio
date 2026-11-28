@@ -3,16 +3,15 @@
 import { useState } from "react";
 import Glass from "./Glass";
 
-type Project = { title: string; blurb: string; category: "Web" | "AI" | "Data"; stack: string[]; href: string };
+type Project = { title: string; blurb: string; category: "Web" | "AI" | "Data" | "Other"; stack: string[]; href: string };
 
 const PROJECTS: Project[] = [
-  { title: "Reflection Agent", blurb: "A journaling companion that asks follow-up questions and surfaces patterns over time.", category: "AI", stack: ["Next.js", "TypeScript", "LLM API"], href: "#" },
-  { title: "Team Dashboard", blurb: "Realtime React dashboard for tracking sprint progress across a team.", category: "Web", stack: ["React", "TypeScript", "REST"], href: "#" },
-  { title: "Sales Cleaning Pipeline", blurb: "ETL that cleans raw order exports and loads a normalized SQL schema.", category: "Data", stack: ["Python", "Pandas", "MySQL"], href: "#" },
-  { title: "Portfolio v1", blurb: "The site you are on: glass UI, canvas particles and zero UI libraries.", category: "Web", stack: ["Next.js", "CSS"], href: "#" },
+  { title: "KAIte", blurb: "An AI agent that helps you reflect on your AI usage.", category: "AI", stack: ["React.js", "TypeScript", "LLM APIs"], href: "#" },
+  { title: "hPortfolio", blurb: "The site you are on: glass UI, canvas particles, and a one stop shop for everything me.", category: "Web", stack: ["Next.js", "CSS"], href: "#" },
+  { title: "Get Out!", blurb: "A text based story game that takes elements of RPGs and map based games", category: "Other", stack: ["Python"], href: "#" },
 ];
 
-const FILTERS = ["All", "Web", "AI", "Data"] as const;
+const FILTERS = ["All", "Web", "AI", "Data", "Other"] as const;
 
 export default function Projects() {
   const [filter, setFilter] = useState<(typeof FILTERS)[number]>("All");
