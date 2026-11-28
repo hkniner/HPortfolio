@@ -6,8 +6,8 @@ const display = Sora({ subsets: ["latin"], variable: "--font-display" });
 const body = Manrope({ subsets: ["latin"], variable: "--font-body" });
 
 export const metadata: Metadata = {
-  title: "Your Name — Software Engineer",
-  description: "Portfolio of Your Name: web apps, AI tools and data projects.",
+  title: "Portfolio - Henry Koch",
+  description: "Portfolio of Henry Koch: web apps, AI tools and data projects.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

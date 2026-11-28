@@ -53,6 +53,37 @@ p.lead { color: var(--mute); max-width: 52ch; font-size: 1.08rem; }
 .glass:hover::before { opacity: 1; }
 .glass > * { position: relative; }
 
+/* glow variant: <Glass glow> */
+@property --angle { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes spin { to { --angle: 360deg; } }
+.glass.glow {
+  border-color: transparent;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.09),
+    0 0 26px -8px rgba(110, 231, 249, 0.45),
+    0 0 70px -24px rgba(167, 139, 250, 0.5);
+}
+.glass.glow::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  padding: 1.5px;
+  border-radius: inherit;
+  pointer-events: none;
+  background: conic-gradient(from var(--angle), var(--cyan), var(--violet), transparent 60%, var(--cyan));
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: spin 6s linear infinite;
+}
+.glass.glow:hover {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 0 36px -6px rgba(110, 231, 249, 0.65),
+    0 0 90px -20px rgba(167, 139, 250, 0.7);
+}
+@media (prefers-reduced-motion: reduce) { .glass.glow::after { animation: none; } }
+
 /* nav */
 nav.glass {
   position: sticky; top: 16px; z-index: 10; margin-top: 16px;
