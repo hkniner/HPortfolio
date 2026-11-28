@@ -76,7 +76,7 @@ export default function ParticleField() {
       ctx.beginPath(); ctx.arc(b.x, b.y, b.r * 0.7, Math.PI * 1.08, Math.PI * 1.42); ctx.stroke();
     };
 
-    function draw(t: number) {
+    const draw = (t: number) => {
       ctx.clearRect(0, 0, w, h);
 
       bubbles.forEach((b, i) => {
@@ -115,7 +115,7 @@ export default function ParticleField() {
       }
 
       if (!reduce) raf = requestAnimationFrame(draw);
-    }
+    };
 
     const onMove = (e: PointerEvent) => { mouse.x = e.clientX; mouse.y = e.clientY; };
     const onLeave = () => { mouse.x = mouse.y = -9999; };
