@@ -16,7 +16,7 @@ export default function Home() {
       <ParticleField />
       <main className="wrap">
         <Glass as="nav">
-          <span className="logo">HK</span>
+          <a className="logo" href="">HK</a>
           <ul>
             <li><a href="#work">Work</a></li>
             <li><a href="#skills">Skills</a></li>
