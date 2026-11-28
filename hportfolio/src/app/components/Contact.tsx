@@ -17,7 +17,7 @@ export default function Contact() {
     }
   };
   return (
-    <Glass className="contact">
+    <Glass glow className="contact">
       <h2>Get in contact with me</h2>
       <p className="lead" style={{ margin: "0 auto" }}>
         Open to internships, freelance work and interesting side projects.

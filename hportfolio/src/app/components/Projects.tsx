@@ -28,7 +28,7 @@ export default function Projects() {
       </div>
       <div className="grid">
         {shown.map((p) => (
-          <Glass key={p.title} as="a" className="card">
+          <Glass glow key={p.title} as="a" className="card">
             <h3>{p.title}</h3>
             <p>{p.blurb}</p>
             <div className="tags">{p.stack.map((s) => <span key={s} className="tag">{s}</span>)}</div>

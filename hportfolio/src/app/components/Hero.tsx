@@ -28,7 +28,7 @@ export default function Hero() {
           <a className="btn" href="#contact">Get in touch</a>
         </div>
       </div>
-      <Glass className="status">
+      <Glass glow className="status">
         <h3><span className="live" />Available for new projects</h3>
         <dl>
           <div><dt>Based in</dt><dd>Orono, Maine</dd></div>

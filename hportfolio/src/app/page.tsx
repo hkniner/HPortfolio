@@ -35,7 +35,7 @@ export default function Home() {
           <h2>My Technologies</h2>
           <div className="skills">
             {Object.entries(SKILLS).map(([group, items]) => (
-              <Glass key={group}>
+              <Glass glow key={group}>
                 <h3>{group}</h3>
                 <div className="tags">{items.map((s) => <span key={s} className="tag">{s}</span>)}</div>
               </Glass>
