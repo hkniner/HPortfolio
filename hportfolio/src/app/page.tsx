@@ -3,6 +3,7 @@ import Glass from "./components/Glass";
 import Hero from "./components/Hero";
 import Projects from "./components/Projects";
 import Contact from "./components/Contact";
+import Intro from "./components/Intro";
 
 const SKILLS = {
   "Frontend": ["TypeScript", "React", "Next.js", "CSS"],
@@ -13,10 +14,11 @@ const SKILLS = {
 export default function Home() {
   return (
     <>
+      <Intro />
       <ParticleField />
       <main className="wrap">
         <Glass as="nav">
-          <a className="logo" href="">HK</a>
+          <a id="nav-logo" className="logo" href="#">HK</a>
           <ul>
             <li><a href="#work">Work</a></li>
             <li><a href="#skills">Skills</a></li>
