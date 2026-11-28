@@ -30,7 +30,7 @@ jobs:
         working-directory: hportfolio
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: ./out
+          path: hportfolio/out
 
   deploy:
     needs: build
