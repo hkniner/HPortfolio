@@ -26,7 +26,7 @@ export default function ParticleField() {
 
     // Create or recycle a bubble. `anywhere` scatters it across the screen (first load).
     const spawn = (b: Partial<Bubble>, anywhere: boolean): Bubble => {
-      const r = 4 + Math.random() ** 2 * 26;
+      const r = 4 + Math.random() ** 2 * 14;
       return {
         x: Math.random() * w,
         y: anywhere ? Math.random() * h : h + r + Math.random() * 120,
@@ -46,7 +46,7 @@ export default function ParticleField() {
       canvas.width = w * dpr;
       canvas.height = h * dpr;
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      const count = Math.max(14, Math.min(46, Math.floor(w / 36)));
+      const count = Math.max(14, Math.min(12, Math.floor(w / 36)));
       bubbles = Array.from({ length: count }, () => spawn({}, true));
       pops = [];
       if (reduce) draw(0);
