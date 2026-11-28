@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   output: "export",
   images: { unoptimized: true},
-  basePath: "/HPortfolio",
+  basePath: "/hPortfolio",
   turbopack: {
     rules: {
       "*.css": {
