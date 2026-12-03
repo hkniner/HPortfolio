@@ -8,7 +8,8 @@ type Project = { title: string; blurb: string; category: "Web" | "AI" | "Data" |
 const PROJECTS: Project[] = [
   { title: "KAIte", blurb: "An AI agent that helps you reflect on your AI usage.", category: "AI", stack: ["React.js", "TypeScript", "LLM APIs"], href: "#" },
   { title: "hPortfolio", blurb: "The site you are on: glass UI, canvas particles, and a one stop shop for everything me.", category: "Web", stack: ["Next.js", "CSS"], href: "#" },
-  { title: "Get Out!", blurb: "A text based story game that takes elements of RPGs and map based games", category: "Other", stack: ["Python"], href: "#" },
+  { title: "Sneak Out!", blurb: "A text based story game that takes elements of RPGs and map based games", category: "Other", stack: ["Python"], href: "#" },
+  { title: "R1S Bot", blurb: "A Discord Bot that takes in API Data and sorts it in the form of a leaderboard", category: "Other", stack: ["Python", "APIs", "Discord"], href: "#" }
 ];
 
 const FILTERS = ["All", "Web", "AI", "Data", "Other"] as const;
